@@ -28,7 +28,7 @@ TARGET_NO_BOOTLOADER := true
 
 # Kernel
 BOARD_KERNEL_BASE := 0x10100000
-BOARD_KERNEL_CMDLINE := console=ttyHSL0,115200,n8 earlycon=msm_serial_dm,0xf991e000 androidboot.console=ttyHSL0 androidboot.hardware=martini androidboot.bootdevice=msm_sdcc.1 user_debug=31 maxcpus=4 msm_watchdog_v2.enable=1
+BOARD_KERNEL_CMDLINE := console=ttyHSL0,115200,n8 no_console_suspend earlycon=msm_serial_dm,0xf991e000 androidboot.console=ttyHSL0 androidboot.hardware=martini androidboot.bootdevice=msm_sdcc.1 user_debug=31 maxcpus=4 msm_watchdog_v2.enable=1
 # The 3.4 kernel uses the legacy android_usb gadget, not USB configfs.
 BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 BOARD_KERNEL_CMDLINE += loop.max_part=7
